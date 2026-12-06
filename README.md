@@ -43,11 +43,11 @@ Welcome to my GitHub profile! 🚀
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dipakkhillare&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dipakkhillare&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 ## 🔥 GitHub Streak
 
