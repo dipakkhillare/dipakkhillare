@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**dipakkhillare/dipakkhillare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Dipak Khillare
 
-Here are some ideas to get you started:
+### MCA Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile! 🚀
+
+## 👨‍💻 About Me
+
+- 🎓 Currently pursuing MCA
+- 💻 Interested in Web Development and Software Development
+- 🌱 Learning Java, Python and PHP
+- 🗄️ Working with MySQL and PostgreSQL
+- 🚀 Building real-world web applications
+- 📍 Maharashtra, India
+
+## 🛠️ Technical Skills
+
+- Languages: C, Java, Python, PHP
+- Frontend: HTML, CSS, JavaScript
+- Database: MySQL, PostgreSQL
+- Tools: Git, GitHub, VS Code
+
+## 📂 My Projects
+
+- College Management System
+- Government Schemes Portal
+- CSC Service Center Website
+
+## 🌐 Connect With Me
+
+- Website: https://dipakcsccenter.com/
+- GitHub: https://github.com/dipakkhillare
+
+---
+⭐ Thanks for visiting my profile!
